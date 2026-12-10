@@ -1,0 +1,2909 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "nom": "Carte des modèles IA 2026",
+    "as_of": "2026-12-10",
+    "couverture": "2026",
+    "critere_inclusion": "Modèles de base 2026 : poids ouverts (téléchargeables), modèles propriétaires de référence (API) et modèles annoncés en cours d'ouverture des poids. Exclus : fine-tunes, quantifications, sorties antérieures à 2026 — exception : la catégorie « World model » retient quelques modèles de référence 2025 (écosystème jeune). Fournisseurs d'inférence (API) référencés via Artificial Analysis. Modèles de décision (famille Jev / System One, catégorie « Décision » créée le 2026-12-10) intégrés sur demande.",
+    "mainteneur": "Rock Robot",
+    "format": "GeoJSON (RFC 7946) — un feature = un laboratoire, une entreprise ou un fournisseur d'inférence",
+    "nb_laboratoires": 46,
+    "nb_modeles": 83
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "DeepSeek",
+        "city": "Hangzhou",
+        "country": "Chine",
+        "categories": [
+          "LLM"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "MIT"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "DeepSeek",
+            "category": "LLM",
+            "name": "DeepSeek-V4-Pro",
+            "date": "2026-04-24",
+            "params": "1 600 Md total / 49 Md actifs (MoE)",
+            "license": "MIT",
+            "access": "open",
+            "note": "Contexte 1 M tokens"
+          },
+          {
+            "family": "DeepSeek",
+            "category": "LLM",
+            "name": "DeepSeek-V4-Flash",
+            "date": "2026-04-24",
+            "params": "284 Md total / 13 Md actifs (MoE)",
+            "license": "MIT",
+            "access": "open",
+            "note": "Contexte 1 M tokens"
+          },
+          {
+            "family": "DeepSeek",
+            "category": "LLM",
+            "name": "DeepSeek-V4.1-Flash",
+            "date": "2026-09-10",
+            "params": "Non communiqué",
+            "license": "MIT",
+            "access": "open",
+            "note": "Mise à jour du checkpoint le 2026-10-17 (DeepSeek-V4.1-Flash-1017) ; les anciens checkpoints V4 Flash restent téléchargeables"
+          }
+        ],
+        "hardware": [],
+        "notes": [
+          "Poids et dépôt sous licence MIT. Décembre 2026 : politique DeepSeek pouvant restreindre la publication des poids futurs (niveaux L1-L3) ; les poids existants restent téléchargeables."
+        ],
+        "sources": [
+          {
+            "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
+            "label": "Hugging Face — DeepSeek-V4-Pro",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/blog/deepseekv4",
+            "label": "Hugging Face Blog — DeepSeek-V4 (2026-04-24)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+            "label": "Hugging Face — DeepSeek-V4.1-Flash (2026-09-10, MIT)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://aiprimetech.io/blog/deepseek-open-weight-release-policy/",
+            "label": "Aiprimetech — politique de publication des poids DeepSeek (2026-12-04)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.1551,
+          30.2741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Z.ai (Zhipu AI)",
+        "city": "Pékin",
+        "country": "Chine",
+        "categories": [
+          "LLM"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "MIT",
+          "Fermé (API)"
+        ],
+        "accesses": [
+          "open",
+          "pending"
+        ],
+        "models": [
+          {
+            "family": "GLM",
+            "category": "LLM",
+            "name": "GLM-5",
+            "date": "2026-02-11",
+            "params": "745 Md total / 44 Md actifs (MoE)",
+            "license": "MIT",
+            "access": "open",
+            "note": "Contexte ~200 K ; SWE-Bench Verified 77,8 %"
+          },
+          {
+            "family": "GLM",
+            "category": "LLM",
+            "name": "GLM-5.1",
+            "date": "2026-04-03",
+            "params": "754 Md total / 40 Md actifs (MoE)",
+            "license": "MIT",
+            "access": "open",
+            "note": "Contexte 200 K ; exécution autonome ~8 h"
+          },
+          {
+            "family": "GLM",
+            "category": "LLM",
+            "name": "GLM-5.2",
+            "date": "2026-06-16",
+            "params": "Non communiqué",
+            "license": "MIT",
+            "access": "open"
+          },
+          {
+            "family": "GLM",
+            "category": "LLM",
+            "name": "GLM-5.3",
+            "date": "2026-08-25",
+            "params": "Non communiqué",
+            "license": "Autre (base) / MIT (Flash)",
+            "access": "open",
+            "note": "Multimodal image-texte ; la variante Flash est sous MIT, la base 5.3 sous licence « other »"
+          },
+          {
+            "family": "GLM",
+            "category": "LLM",
+            "name": "GLM-5.4",
+            "date": "2026-11-22",
+            "params": "≈750 Md (Loop Transformer, niveau annoncé comparable à 2-3 T)",
+            "license": "Fermé (API) — poids à venir",
+            "access": "pending",
+            "note": "Annoncé le 2026-11-22 ; poids non publiés au 2026-12-10 — ouverture annoncée après durcissement sécurité ; disponible via API/Coding Plan et Amazon Bedrock depuis décembre 2026 ; réutilise 28 couches de la base GLM-5 en boucle"
+          }
+        ],
+        "hardware": [],
+        "notes": [
+          "Famille GLM : poids ouverts depuis 2024 ; GLM-5 à GLM-5.3 téléchargeables, GLM-5.4 annoncé sans poids."
+        ],
+        "sources": [
+          {
+            "url": "https://huggingface.co/zai-org/GLM-5",
+            "label": "Hugging Face — zai-org/GLM-5",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+            "label": "Hugging Face — zai-org/GLM-5.3-Flash",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://z.ai/blog/glm-5.4",
+            "label": "Z.ai — GLM-5.4 (2026-11-22)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Moonshot AI",
+        "city": "Pékin",
+        "country": "Chine",
+        "categories": [
+          "LLM"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "MIT modifiée",
+          "Kimi K3.1 Pro License (style MIT)"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Kimi",
+            "category": "LLM",
+            "name": "Kimi K3",
+            "date": "2026-07-27",
+            "params": "2,8 T total / ~104 Md actifs (896 experts, 16 actifs)",
+            "license": "MIT modifiée",
+            "access": "open",
+            "note": "Contexte 1 048 576 tokens ; vision native ; poids MXFP4 (~1,56 To). Conditions : attribution si > 100 M utilisateurs actifs/mois ; accord commercial si CA > 20 M$ sur 12 mois"
+          },
+          {
+            "family": "Kimi",
+            "category": "LLM",
+            "name": "Kimi K3.1 Pro",
+            "date": "2026-10-23",
+            "params": "2,8 T total / 104 Md actifs (MoE)",
+            "license": "Kimi K3.1 Pro License (style MIT)",
+            "access": "open",
+            "note": "Post-entraîné de K3 (24 des 93 couches passent en Gated DSA) ; contexte 1 M ; texte + image ; poids publiés le 2026-11-04 (96 shards, 1,56 To, MXFP4/QAT) ; licence style MIT avec conditions à l'échelle ; variante « Highspeed » annoncée (checkpoint non confirmé)"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://simonwillison.net/2026/Jul/27/kimi-k3/",
+            "label": "Simon Willison — Kimi K3 weights (2026-07-27)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+            "label": "Hugging Face — moonshotai/Kimi-K3.1-Pro (poids 2026-11-04)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Alibaba Group",
+        "city": "Hangzhou",
+        "country": "Chine",
+        "categories": [
+          "LLM",
+          "Image/Vidéo",
+          "ASR"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Licence communautaire",
+          "Apache 2.0",
+          "Autre (licence Qwen)"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Qwen",
+            "category": "LLM",
+            "name": "Qwen3.8-Flash-Next",
+            "date": "2026-08-26",
+            "params": "125 Md + 51 Md (table n-grammes) + 4 Md MTP / 6 Md actifs par token",
+            "license": "Qwen Community License 1.0",
+            "access": "open",
+            "note": "Contexte 262 K -> 1 M ; multimodal image-texte ; avant-première de l'architecture Qwen4"
+          },
+          {
+            "family": "Qwen",
+            "category": "LLM",
+            "name": "Qwen4-35B-A3B",
+            "date": "2026-12-03",
+            "params": "≈35 Md total / ≈3,8 Md actifs (MoE) + 20,5 Md (compression PLE)",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Multimodal ; contexte 1 M ; premier modèle ouvert de la série Qwen4 (le flagship Qwen4-Max reste propriétaire)"
+          },
+          {
+            "family": "Qwen-Image",
+            "category": "Image/Vidéo",
+            "name": "Qwen-Image-2.1",
+            "date": "2026-09-14",
+            "params": "Non communiqué",
+            "license": "Autre (licence Qwen)",
+            "access": "open",
+            "note": "Support jour-zéro dans stable-diffusion.cpp le 2026-09-20"
+          },
+          {
+            "family": "Qwen",
+            "category": "ASR",
+            "name": "Qwen3-ASR-1.7B / 0.6B",
+            "date": "2026-01-28",
+            "params": "1,7 Md / 0,6 Md",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "52 langues (30 langues + 22 dialectes chinois) ; identification de langue ; TTFT ~92 ms"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://qwen.ai/blog?id=qwen3.8-flash-next",
+            "label": "Blog Qwen — Qwen3.8-Flash-Next",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+            "label": "Hugging Face — Qwen/Qwen3.8-Flash-Next",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+            "label": "Hugging Face — Qwen/Qwen4-35B-A3B (2026-12-03, Apache 2.0)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/Qwen/Qwen-Image-2.1",
+            "label": "Hugging Face — Qwen/Qwen-Image-2.1 (2026-09-14)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B",
+            "label": "Hugging Face — Qwen/Qwen3-ASR-1.7B",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.1551,
+          30.2741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "MiniMax",
+        "city": "Shanghai",
+        "country": "Chine",
+        "categories": [
+          "LLM",
+          "Image/Vidéo"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Non commerciale",
+          "Fermé (API)",
+          "Licence communautaire",
+          "Autre (licence MiniMax)"
+        ],
+        "accesses": [
+          "open",
+          "pending"
+        ],
+        "models": [
+          {
+            "family": "MiniMax",
+            "category": "LLM",
+            "name": "MiniMax-M2.7",
+            "date": "2026-03",
+            "params": "230 Md total / 10 Md actifs",
+            "license": "Non commerciale",
+            "access": "open"
+          },
+          {
+            "family": "MiniMax",
+            "category": "LLM",
+            "name": "MiniMax-M3",
+            "date": "2026 (début)",
+            "params": "Non communiqué",
+            "license": "Poids ouverts",
+            "access": "open",
+            "note": "Contexte 1 M ; multimodal (architecture MSA) ; licence non précisée par la source"
+          },
+          {
+            "family": "MiniMax",
+            "category": "LLM",
+            "name": "MiniMax-M4",
+            "date": "2026-12-02",
+            "params": "2,74 T total / 66 Md actifs (MoE)",
+            "license": "Fermé (API) — poids à venir",
+            "access": "pending",
+            "note": "Annoncé début décembre 2026 (pas de date officielle) ; poids annoncés « dans les prochaines semaines » après évaluations sécurité ; contexte 1 M ; API 0,80 $/Md tokens en entrée, 3,10 $/Md en sortie"
+          },
+          {
+            "family": "MiniMax",
+            "category": "Image/Vidéo",
+            "name": "MiniMax-H3",
+            "date": "2026-07-28",
+            "params": "~33 Md (poids Hugging Face)",
+            "license": "MiniMax H3 Community License",
+            "access": "open",
+            "note": "Système omni-modal : comprend texte/image/vidéo/audio, génère vidéo avec audio stéréophonique natif, jusqu'à 2K"
+          },
+          {
+            "family": "MiniMax",
+            "category": "Image/Vidéo",
+            "name": "MiniMax-H3-Image",
+            "date": "2026-11-03",
+            "params": "Non communiqué",
+            "license": "Autre (licence MiniMax)",
+            "access": "open",
+            "note": "Variante image du système omni-modal MiniMax-H3 ; support jour-zéro stable-diffusion.cpp le 2026-11-11"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://artificialanalysis.ai/models/comparisons/minimax-m2-7-vs-nvidia-nemotron-3-nano-30b-a3b-reasoning",
+            "label": "Artificial Analysis — MiniMax-M2.7",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://minimax.io/blog/m4",
+            "label": "MiniMax — annonce M4 (décembre 2026)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+            "label": "GitHub — MiniMax-AI/MiniMax-M4",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+            "label": "Hugging Face — MiniMaxAI/MiniMax-H3",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
+            "label": "Hugging Face — MiniMaxAI/MiniMax-H3-Image (2026-11-03)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4737,
+          31.2304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Mistral AI",
+        "city": "Paris",
+        "country": "France",
+        "categories": [
+          "LLM"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "MIT modifiée"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Mistral",
+            "category": "LLM",
+            "name": "Mistral Large 4 « Le Chonk »",
+            "date": "2026-10-29",
+            "params": "1 T (multimodal)",
+            "license": "MIT modifiée",
+            "access": "open",
+            "note": "Entraîné en Europe ; meilleur open-weight coding selon l'annonce. Libre d'usage, modification, fine-tuning et commercialisation ; les fournisseurs de Model-as-a-Service doivent passer par Mistral"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://mistral.ai/news/mistral-large-4-oss/",
+            "label": "Mistral AI — Mistral Large 4 open weights (2026-10-29)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3422,
+          48.8606
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Google",
+        "city": "Mountain View",
+        "country": "États-Unis",
+        "categories": [
+          "LLM",
+          "World model",
+          "Décision"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Apache 2.0",
+          "Fermé (API)",
+          "Fermé (recherche)"
+        ],
+        "accesses": [
+          "open",
+          "closed"
+        ],
+        "models": [
+          {
+            "family": "Gemma",
+            "category": "LLM",
+            "name": "Gemma 4",
+            "date": "2026-04-02",
+            "params": "E2B (2,3 Md) / E4B (4,5 Md) / 12 Md / 31 Md / 26 Md-A4B (MoE)",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Contexte 128 K-256 K ; + DiffusionGemma 26B-A4B (génération de texte par diffusion, 256 K, Apache 2.0)"
+          },
+          {
+            "family": "Gemini",
+            "category": "LLM",
+            "name": "Gemini 3.1 Pro",
+            "date": "2026-02-19",
+            "params": "Non communiqué",
+            "license": "Fermé (API)",
+            "access": "closed",
+            "note": "Modèle phare Google DeepMind ; accessible via API et produits Google. Google publie aussi les poids ouverts de la famille Gemma (entrée précédente)"
+          },
+          {
+            "family": "Gemini",
+            "category": "LLM",
+            "name": "Gemini 4 Argon",
+            "date": "2026-10-13",
+            "params": "Non communiqué",
+            "license": "Fermé (API)",
+            "access": "closed",
+            "note": "Modèle frontier (travail de fond : code, finance, droit, cybersécurité, science) ; contexte 1 M ; prix d'intro 2 $/Md tokens en entrée et 10 $/Md en sortie, puis 4 $/20 $ à partir du 2026-11-30"
+          },
+          {
+            "family": "Gemini",
+            "category": "LLM",
+            "name": "Gemini 4 Carbon",
+            "date": "2026-11-10",
+            "params": "Non communiqué",
+            "license": "Fermé (API)",
+            "access": "closed",
+            "note": "Annoncé le 2026-10-28, généralisé le 2026-11-10 ; modèle le plus capable (cybersécurité SOTA, horizon long) ; même prix d'intro qu'Argon"
+          },
+          {
+            "family": "Gemini",
+            "category": "LLM",
+            "name": "Gemini 4 Hydrogen",
+            "date": "2026-11-12",
+            "params": "Non communiqué",
+            "license": "Fermé (API)",
+            "access": "closed",
+            "note": "Exécution rapide pour workflows agentiques du quotidien ; prix plats 1,50 $/7,50 $ ; contexte 1 M ; ouvert à tous les tiers, utilisateurs gratuits compris"
+          },
+          {
+            "family": "Gemini",
+            "category": "LLM",
+            "name": "Gemini 4 Neon",
+            "date": "2026-11-18",
+            "params": "Non communiqué",
+            "license": "Fermé (API)",
+            "access": "closed",
+            "note": "Niveau frontier pour code complexe, analyse et workflows enterprise ; quatre niveaux de réflexion dont xhigh ; 3 $/15 $ (entrées cachées 0,15 $) ; contexte 1 M"
+          },
+          {
+            "family": "Genie",
+            "category": "World model",
+            "name": "Genie 3",
+            "date": "2025-08-05",
+            "params": "Non communiqué",
+            "license": "Fermé (recherche)",
+            "access": "closed",
+            "note": "World model généraliste : environnements interactifs générés depuis texte, navigation temps réel 24 fps / 720p, consistance ~1 min, « promptable world events » ; « limited research preview » — ni poids ni accès public"
+          },
+          {
+            "family": "DiffusionGemma",
+            "category": "Décision",
+            "name": "DiffusionGemma 26B-A4B",
+            "date": "2026-06-10",
+            "params": "≈26 Md MoE / 3,8 Md actifs",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Modèle de diffusion texte expérimental (blocs générés en parallèle ; images et vidéo en entrée) ; devenu moteur de décision open de référence via le mode structured-read de vLLM : une passe = probabilités calibrées par emplacement. Validé Red Hat AI (checkpoints FP8/NVFP4)."
+          }
+        ],
+        "hardware": [],
+        "notes": [
+          "Famille Gemini 4 (Argon, Carbon, Hydrogen, Neon) : modèles propriétaires via API et produits Google (app Gemini, Search, Antigravity). Google publie aussi les poids ouverts de la famille Gemma (entrée précédente).",
+          "Base Gemma 4 ; qualité globale inférieure aux Gemma 4 autorégressifs — positionné pour la vitesse et les workflows interactifs."
+        ],
+        "sources": [
+          {
+            "url": "https://huggingface.co/blog/gemma4",
+            "label": "Hugging Face Blog — Gemma 4",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/google/gemma-4-E4B",
+            "label": "Hugging Face — google/gemma-4-E4B",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://blog.google/products/gemini/gemini-3-1-pro/",
+            "label": "Google — Gemini 3.1 Pro (2026-02-19)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
+            "label": "Google — Gemini 4 Argon (2026-10-13)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+            "label": "Google — Gemini 4 Carbon (annoncé 2026-10-28)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+            "label": "Google — Gemini 4 Carbon disponible (2026-11-10)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+            "label": "Google — Gemini 4 Hydrogen (2026-11-12)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+            "label": "Google — Gemini 4 Neon (2026-11-18)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
+            "label": "Google DeepMind — Genie 3 (2025-08-05)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/diffusion-gemma-faster-text-generation/",
+            "label": "Google — Introducing DiffusionGemma (2026-06-10)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://developers.redhat.com/articles/2026/09/28/run-decision-model-vllm-and-red-hat-ai",
+            "label": "Red Hat Developer — Run decision models on vLLM using DiffusionGemma (2026-09-28)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.0838,
+          37.3861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Cohere",
+        "city": "Toronto",
+        "country": "Canada",
+        "categories": [
+          "LLM",
+          "ASR"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Apache 2.0"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Command",
+            "category": "LLM",
+            "name": "Command A+",
+            "date": "2026-05-20",
+            "params": "218 Md total / 25 Md actifs (MoE creux)",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "128 experts (8 actifs + 1 partagé) ; texte + image ; agentique, raisonnement, multilingue"
+          },
+          {
+            "family": "Transcribe",
+            "category": "ASR",
+            "name": "Cohere Transcribe",
+            "date": "2026-03",
+            "params": "2 Md",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Horodatages mots par mots ; remplacé par Transcribe 2.0"
+          },
+          {
+            "family": "Transcribe",
+            "category": "ASR",
+            "name": "Cohere Transcribe 2.0",
+            "date": "2026-12-04",
+            "params": "~2,1 Md",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "14 langues ; modes verbatim/clean ; horodatages mots ; alignement forcé"
+          },
+          {
+            "family": "Transcribe",
+            "category": "ASR",
+            "name": "Cohere Transcribe 2.0 nano",
+            "date": "2026-12",
+            "params": "0,5 Md",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Variante compacte"
+          }
+        ],
+        "hardware": [
+          "2x H100 minimum"
+        ],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://cohere.com/blog/command-a-plus",
+            "label": "Cohere — Command A+ (2026-05-20)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/CohereLabs/command-a-plus-05-2026-bf16",
+            "label": "Hugging Face — CohereLabs/command-a-plus-05-2026-bf16",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+            "label": "Hugging Face — CohereLabs/cohere-transcribe-2.0",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3832,
+          43.6532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "IBM",
+        "city": "Armonk (New York)",
+        "country": "États-Unis",
+        "categories": [
+          "LLM",
+          "ASR"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Apache 2.0"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Granite",
+            "category": "LLM",
+            "name": "Granite 4.1",
+            "date": "2026-04-06",
+            "params": "3 Md / 8 Md / 30 Md (denses)",
+            "license": "Apache 2.0",
+            "access": "open"
+          },
+          {
+            "family": "Granite",
+            "category": "LLM",
+            "name": "Granite Vision 4.1",
+            "date": "2026-04-16",
+            "params": "4 Md",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Image-texte"
+          },
+          {
+            "family": "Granite Speech",
+            "category": "ASR",
+            "name": "Granite Speech 4.1",
+            "date": "2026-04-16",
+            "params": "2 Md",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "6 langues (en, fr, de, es, pt, ja) ; CTC / non-autorégressif ; variantes -plus et -nar"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://huggingface.co/ibm-granite/granite-4.1-8b",
+            "label": "Hugging Face — ibm-granite/granite-4.1-8b",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/ibm-granite/granite-speech-4.1-2b",
+            "label": "Hugging Face — ibm-granite/granite-speech-4.1-2b",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7204,
+          41.0411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Meta",
+        "city": "Menlo Park",
+        "country": "États-Unis",
+        "categories": [
+          "LLM"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Apache 2.0",
+          "Fermé (API)"
+        ],
+        "accesses": [
+          "open",
+          "closed"
+        ],
+        "models": [
+          {
+            "family": "Muse",
+            "category": "LLM",
+            "name": "Muse Glimmer",
+            "date": "2026-08-09",
+            "params": "~30 Md dense + encodeur de perception",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Multimodal image-texte ; distillé de Muse Spark ; > 55 Go en BF16, quantification requise pour le matériel grand public"
+          },
+          {
+            "family": "Muse",
+            "category": "LLM",
+            "name": "Muse Wonder & Muse Wonder Full",
+            "date": "2026-10-12",
+            "params": "Non communiqué",
+            "license": "Fermé (API)",
+            "access": "closed",
+            "note": "Premiers modèles frontier de Meta (Superintelligence Lab) ; performance SOTA en tâches agentiques personnelles et professionnelles"
+          }
+        ],
+        "hardware": [
+          "1 GPU grand public (quantisé)"
+        ],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
+            "label": "Hugging Face — meta-models/Muse-Glimmer-30B",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
+            "label": "Meta — Muse Wonder & Muse Wonder Full (2026-10-12)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder/",
+            "label": "TechCrunch — premier modèle frontier de Meta (2026-10-12)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1817,
+          37.4529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "TII (Technology Innovation Institute)",
+        "city": "Abu Dhabi",
+        "country": "Émirats arabes unis",
+        "categories": [
+          "LLM"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Licence communautaire"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Falcon",
+            "category": "LLM",
+            "name": "Falcon-H1R",
+            "date": "2026-01",
+            "params": "7 Md",
+            "license": "Falcon LLM License 1.0 (base Apache 2.0)",
+            "access": "open",
+            "note": "Modèle de raisonnement"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://venturebeat.com/technology/tiis-falcon-h1r-7b-can-out-reason-models-up-to-7x-its-size-and-its-mostly/",
+            "label": "VentureBeat — Falcon H1R (janvier 2026)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.3773,
+          24.4539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "OpenAI",
+        "city": "San Francisco",
+        "country": "États-Unis",
+        "categories": [
+          "LLM",
+          "Décision"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Fermé (API)"
+        ],
+        "accesses": [
+          "closed"
+        ],
+        "models": [
+          {
+            "family": "GPT",
+            "category": "LLM",
+            "name": "GPT-6 Sol & Luna",
+            "date": "2026-09-22",
+            "params": "Non communiqué",
+            "license": "Fermé (API)",
+            "access": "closed",
+            "note": "Sortie API le 2026-09-22 ; déployés dans ChatGPT en octobre 2026 ; tarifs API réduits de 50 % par rapport à GPT-5.6"
+          },
+          {
+            "family": "GPT",
+            "category": "LLM",
+            "name": "GPT-6.1 Sol",
+            "date": "2026-09-29",
+            "params": "Non communiqué",
+            "license": "Fermé (API)",
+            "access": "closed",
+            "note": "Mise à jour de la famille GPT-6 annoncée le 2026-09-29"
+          },
+          {
+            "family": "GPT",
+            "category": "LLM",
+            "name": "GPT-6 Astra",
+            "date": "2026-11",
+            "params": "Non communiqué",
+            "license": "Fermé (API)",
+            "access": "closed",
+            "note": "Modèle le plus capable de la famille GPT-6 ; GPT-6.2 Astra & Sol généralisés dans Microsoft Foundry le 2026-11-17"
+          },
+          {
+            "family": "Decisions API",
+            "category": "Décision",
+            "name": "Decisions API (GPT-6 Luna)",
+            "date": "2026-10-22",
+            "params": "GPT-6 Luna (paramètres non communiqués)",
+            "license": "Fermé (API)",
+            "access": "closed",
+            "note": "Généralisée le 2026-10-22 (bêta publique le 2026-10-06) ; POST /v1/decisions ; réponses typées predicate / choice / score, jusqu'à 400 questions par requête ; 0,10 $/M jetons en entrée, sortie non facturée ; intégration native GPT-Live ; 10× plus rapide que GPT-6 Luna via Responses API."
+          }
+        ],
+        "hardware": [],
+        "notes": [
+          "Famille GPT-6 (Astra, Sol, Luna, 6.1, 6.2) : modèles propriétaires, accessibles via API et ChatGPT. Aucun poids publié.",
+          "Interface de décision construite sur GPT-6 Luna — pas un modèle de base distinct."
+        ],
+        "sources": [
+          {
+            "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+            "label": "OpenAI — Introducing GPT-6 Sol and Luna",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://developers.openai.com/api/docs/changelog",
+            "label": "OpenAI — changelog API (GPT-6 Sol/Luna, 2026-09-22)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://cdn.openai.com/pdf/gpt-6-october.pdf",
+            "label": "OpenAI — GPT-6 Sol & Luna, mise à jour octobre 2026 (system card)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://openai.com/index/decisions-api/",
+            "label": "OpenAI — Decisions API (2026-10-22)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://developers.openai.com/api/docs/guides/decisions",
+            "label": "OpenAI — guide Decisions (API)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4194,
+          37.7749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Anthropic",
+        "city": "San Francisco",
+        "country": "États-Unis",
+        "categories": [
+          "LLM"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Fermé (API)"
+        ],
+        "accesses": [
+          "closed"
+        ],
+        "models": [
+          {
+            "family": "Claude",
+            "category": "LLM",
+            "name": "Claude Opus 4.6",
+            "date": "2026-02-05",
+            "params": "Non communiqué",
+            "license": "Fermé (API)",
+            "access": "closed"
+          },
+          {
+            "family": "Claude",
+            "category": "LLM",
+            "name": "Claude Opus 5",
+            "date": "2026-07-24",
+            "params": "Non communiqué",
+            "license": "Fermé (API)",
+            "access": "closed"
+          },
+          {
+            "family": "Claude",
+            "category": "LLM",
+            "name": "Claude Opus 5.5",
+            "date": "2026-09-22",
+            "params": "Non communiqué",
+            "license": "Fermé (API)",
+            "access": "closed",
+            "note": "Premier modèle de la famille Claude 5.5 ; contexte 1 M ; 4 $/Md tokens en entrée, 20 $/Md en sortie ; mode rapide jusqu'à 2,5×"
+          },
+          {
+            "family": "Claude",
+            "category": "LLM",
+            "name": "Claude Fable 5.2 & Mythos 5.2",
+            "date": "2026-11-09",
+            "params": "Non communiqué",
+            "license": "Fermé (API)",
+            "access": "closed",
+            "note": "Même modèle sous-jacent : Fable = accès général avec gardes-fous cybersécurité/biologie ; Mythos = programmes vérifiés cybersécurité et sciences de la vie ; jusqu'à 30 % plus rapide et 20 % moins cher que Fable 5.1 ; disponible sur Claude Platform, Amazon Bedrock, Google Cloud et Microsoft Foundry"
+          }
+        ],
+        "hardware": [],
+        "notes": [
+          "La famille Claude comprend aussi Opus 4.8, Sonnet 5.5 et Haiku 5.5 (référencés par Artificial Analysis, dates non vérifiées). Modèles propriétaires via API et abonnements ; aucun poids publié."
+        ],
+        "sources": [
+          {
+            "url": "https://www.anthropic.com/claude-opus-5-5",
+            "label": "Anthropic — Introducing Claude Opus 5.5 (2026-09-22)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+            "label": "Anthropic — Claude Fable 5.2 & Mythos 5.2 (2026-11-09)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://www.anthropic.com/claude/opus",
+            "label": "Anthropic — page Claude Opus",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://www.anthropic.com/news/models",
+            "label": "Anthropic — newsroom : modèles",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4194,
+          37.7749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "SpaceXAI (ex-xAI)",
+        "city": "Palo Alto",
+        "country": "États-Unis",
+        "categories": [
+          "LLM"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Fermé (API)"
+        ],
+        "accesses": [
+          "closed"
+        ],
+        "models": [
+          {
+            "family": "Grok",
+            "category": "LLM",
+            "name": "Grok 4.7",
+            "date": "2026-09-21",
+            "params": "Non communiqué",
+            "license": "Fermé (API)",
+            "access": "closed",
+            "note": "Positionné coding et knowledge work, même prix et vitesse que Grok 4.6 ; Grok 5 annoncé mais non sorti au 2026-12-10"
+          }
+        ],
+        "hardware": [],
+        "notes": [
+          "SpaceX a acquis xAI le 2026-02-02 (fusion de 1 250 Md$ : SpaceX 1 000 Md$ + xAI 250 Md$) ; xAI devient une filiale intégrée ; l'entité combinée a coto en juin 2026. Référencé par Artificial Analysis sous « SpaceXAI »."
+        ],
+        "sources": [
+          {
+            "url": "https://x.ai/news/grok-4-7",
+            "label": "xAI — Grok 4.7 (2026-09-21)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/SpaceXAI",
+            "label": "Wikipedia — SpaceXAI (acquisition de xAI, 2026-02-02)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.143,
+          37.4419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Amazon",
+        "city": "Seattle",
+        "country": "États-Unis",
+        "categories": [
+          "LLM"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Autre (licence Amazon Ergo)"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Ergo",
+            "category": "LLM",
+            "name": "Ergo",
+            "date": "2026-11-23",
+            "params": "1,1 T (MoE)",
+            "license": "Autre (licence amazon-ergo-open-weight-license)",
+            "access": "open",
+            "note": "Très grand modèle à poids ouverts d'Amazon ; dépôt Hugging Face Amazon-FMR/Ergo ; licence propre « amazon-ergo-open-weight-license »"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://huggingface.co/Amazon-FMR/Ergo",
+            "label": "Hugging Face — Amazon-FMR/Ergo (2026-11-23)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3321,
+          47.6062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Ai2 (Allen Institute for AI)",
+        "city": "Seattle",
+        "country": "États-Unis",
+        "categories": [
+          "LLM"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Apache 2.0"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Molmo",
+            "category": "LLM",
+            "name": "Molmo 3 4B / 8B",
+            "date": "2026-12-02",
+            "params": "4 Md / 8 Md",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Multimodal image-texte ; grounding spatial et segmentation ; 8B bâti sur Qwen3-8B ; 4B daté du 2026-11-24"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://huggingface.co/allenai/Molmo3-8B",
+            "label": "Hugging Face — allenai/Molmo3-8B (2026-12-02, Apache 2.0)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3321,
+          47.6062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "OVHcloud (OVHai LLM)",
+        "city": "Roubaix",
+        "country": "France",
+        "categories": [
+          "LLM"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Apache 2.0"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Olala",
+            "category": "LLM",
+            "name": "Olala-v1.0-mini-7A1B",
+            "date": "2026-11-17",
+            "params": "≈6,8 Md total / ≈1 Md actifs (MoE hybride Mamba-3/attention)",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Première famille de LLM d'OVHcloud ; 256 experts (6 actifs + 1 partagé) ; contexte 32 K ; 12,8 T tokens ; entraîné sur JUPITER, Jean Zay et MeluXina ; dépôt Hugging Face dès le 2026-10-30 ; variantes summarise/translate annoncées"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://corporate.ovhcloud.com/en/newsroom/news/ovh-olala-mini/",
+            "label": "OVHcloud — Olala mini 7A1B (2026-11-17)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B",
+            "label": "Hugging Face — OVHaiLLM/Olala-v1.0-mini-7A1B (Apache 2.0)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0842,
+          50.6942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "OpenLLM-France (LINAGORA)",
+        "city": "Issy-les-Moulineaux",
+        "country": "France",
+        "categories": [
+          "LLM"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Apache 2.0"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Luciole",
+            "category": "LLM",
+            "name": "Luciole-1B / 8B / 23B-Base",
+            "date": "2026-02-17",
+            "params": "1 Md / 8 Md / 23 Md",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "8B et 23B en architecture hybride Mamba-Transformer ; entraînés sur Jean Zay (GENCI/IDRIS) ; projet France 2030/Bpifrance ; les variantes Instruct (fine-tunes) sont exclues de la carte"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://huggingface.co/OpenLLM-France/Luciole-8B-Base",
+            "label": "Hugging Face — OpenLLM-France/Luciole-8B-Base (Apache 2.0)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.271,
+          48.825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Aleph Alpha",
+        "city": "Heidelberg",
+        "country": "Allemagne",
+        "categories": [
+          "LLM"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Apache 2.0"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Kolibri",
+            "category": "LLM",
+            "name": "Kolibri-1",
+            "date": "2026-10-02",
+            "params": "78,1 Md total / ≈3,5 Md actifs (MoE, 384 experts, 6 actifs)",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Modèle de raisonnement multilingue d'Aleph Alpha"
+          },
+          {
+            "family": "Kolibri",
+            "category": "LLM",
+            "name": "Kolibri-1.1",
+            "date": "2026-11-20",
+            "params": "≈3,5 Md actifs (MoE)",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Attention creuse ; ≈3,4× moins de temps GPU qu'un modèle dense équivalent ; citations améliorées ; plus résistant aux injections de prompt"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1",
+            "label": "Hugging Face — Aleph-Alpha/Kolibri-1 (2026-10-02, Apache 2.0)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1",
+            "label": "Hugging Face — Aleph-Alpha/Kolibri-1.1 (2026-11-20, Apache 2.0)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6724,
+          49.3988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "OpenEuroLLM (consortium)",
+        "city": "Prague",
+        "country": "Tchéquie",
+        "categories": [
+          "LLM"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Apache 2.0"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Prelude",
+            "category": "LLM",
+            "name": "Prelude 9B",
+            "date": "2026-12-03",
+            "params": "9 Md (dense)",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "35 langues ; ≈10 T tokens ; entraîné sur Leonardo (Italie) ; consortium de 20 institutions européennes coordonnées par l'Université Charles (Prague) ; poids, données, code et journaux d'entraînement ouverts"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://huggingface.co/openeurollm",
+            "label": "Hugging Face — openeurollm (Prelude)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535969108824055808/",
+            "label": "LinkedIn — annonce Prelude 9B (3 décembre 2026)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4378,
+          50.0755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Consortium Soofi (KI Bundesverband)",
+        "city": "Berlin",
+        "country": "Allemagne",
+        "categories": [
+          "LLM"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Autre (licence à confirmer)"
+        ],
+        "accesses": [
+          "pending"
+        ],
+        "models": [
+          {
+            "family": "Soofi",
+            "category": "LLM",
+            "name": "Soofi S 30B-A3B",
+            "date": "2026-07-01",
+            "params": "31,6 Md total / ≈3,2 Md actifs (MoE hybride Mamba-2/Transformer)",
+            "license": "Autre (licence à confirmer)",
+            "access": "pending",
+            "note": "Allemand + anglais ; ≈27 T tokens ; entraîné sur l'Industrial AI Cloud de Deutsche Telekom (Munich) ; beta gated sur Hugging Face — publication ouverte annoncée ; consortium allemand (Fraunhofer, DFKI, universités…) coordonné par KI Bundesverband"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://arxiv.org/abs/2607.09424",
+            "label": "arXiv — Soofi S 30B-A3B (rapport technique, juillet 2026)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/Soofi-Project/Soofi-S-Base",
+            "label": "Hugging Face — Soofi-Project/Soofi-S-Base",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://www.iis.fraunhofer.de/en/ff/amm/allinga/ai-model-factory/soofi.html",
+            "label": "Fraunhofer IIS — page Soofi",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.405,
+          52.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Black Forest Labs",
+        "city": "Fribourg",
+        "country": "Allemagne",
+        "categories": [
+          "LLM",
+          "Image/Vidéo"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "CC-BY-NC-4.0",
+          "Apache 2.0",
+          "Autre (BFL)"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "FLUNG",
+            "category": "LLM",
+            "name": "FLUNG 8B",
+            "date": "2026-12-04",
+            "params": "≈8 Md",
+            "license": "CC-BY-NC-4.0",
+            "access": "open",
+            "note": "Premier modèle de langage de BFL : décodage parallèle (~128 tokens) issu du flow matching ; entraînement ~1 T tokens ; licence non commerciale"
+          },
+          {
+            "family": "FLUX",
+            "category": "Image/Vidéo",
+            "name": "FLUX.2 [klein] 4B",
+            "date": "2026-01-14",
+            "params": "4 Md",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Génération et édition d'images"
+          },
+          {
+            "family": "FLUX",
+            "category": "Image/Vidéo",
+            "name": "FLUX.2 [klein] 9B",
+            "date": "2026-01-14",
+            "params": "9 Md",
+            "license": "Autre (licence BFL)",
+            "access": "open"
+          },
+          {
+            "family": "FLUX",
+            "category": "Image/Vidéo",
+            "name": "FLUX.3 Image Klein",
+            "date": "2026-10-13",
+            "params": "Non communiqué",
+            "license": "Autre (licence BFL)",
+            "access": "open",
+            "note": "Support jour-zéro dans stable-diffusion.cpp le 2026-10-16"
+          }
+        ],
+        "hardware": [
+          "4B : ~8 Go VRAM ; 9B : ~15-18 Go"
+        ],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://huggingface.co/black-forest-labs/flung-8b",
+            "label": "Hugging Face — black-forest-labs/flung-8b (2026-12-04)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B",
+            "label": "Hugging Face — FLUX.2-klein-4B (Apache 2.0)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-9B",
+            "label": "Hugging Face — FLUX.2-klein-9B (licence autre)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein",
+            "label": "Hugging Face — black-forest-labs/flux-3-image-klein (2026-10-13)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.8258,
+          47.999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Thinking Machines Lab",
+        "city": "San Francisco",
+        "country": "États-Unis",
+        "categories": [
+          "LLM"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Apache 2.0"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Inkling",
+            "category": "LLM",
+            "name": "Inkling",
+            "date": "2026-07-15",
+            "params": "975 Md",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Plus grand modèle à poids ouverts hors Chine à sa sortie (devant Nemotron 3 Ultra) ; multimodal texte/image/audio ; architecture DeepSeek-V3 avec données synthétiques de post-entraînement issues de Kimi K2.5 ; fine-tuning via Tinker"
+          },
+          {
+            "family": "Inkling",
+            "category": "LLM",
+            "name": "Inkling Small",
+            "date": "2026-07-31",
+            "params": "276 Md",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Version distillée, performance comparable à Inkling"
+          },
+          {
+            "family": "Inkling",
+            "category": "LLM",
+            "name": "Inkling 2 Mini",
+            "date": "2026-11",
+            "params": "Non communiqué",
+            "license": "Non communiqué",
+            "access": "open",
+            "note": "Gagnant face à des modèles bien plus grands en ingénierie logicielle et usage d'outils"
+          }
+        ],
+        "hardware": [],
+        "notes": [
+          "Fondé en février 2025 à San Francisco par Mira Murati (ex-CTO d'OpenAI) et John Schulman (chief scientist) ; levée de 2 Md$ à 12 Md$ de valorisation (juillet 2025, Andreessen Horowitz) ; benefit corporation."
+        ],
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Thinking_Machines_Lab",
+            "label": "Wikipedia — Thinking Machines Lab",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://thinkingmachines.ai/news/introducing-inkling/",
+            "label": "Thinking Machines — Inkling (2026-07-15)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4194,
+          37.7749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "InclusionAI (Ant Group)",
+        "city": "Hangzhou",
+        "country": "Chine",
+        "categories": [
+          "LLM"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Non précisée"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Ling",
+            "category": "LLM",
+            "name": "Ling-3.2-flash",
+            "date": "2026-11",
+            "params": "560 Md total / 25 Md actifs (MoE hybrid-linear)",
+            "license": "Non précisée",
+            "access": "open",
+            "note": "Multimodal natif texte/image/vidéo ; contexte 1 M ; 512 experts (8 actifs) ; 72,1 % sur DeepSWE"
+          },
+          {
+            "family": "Ling",
+            "category": "LLM",
+            "name": "Ling-3.2-air",
+            "date": "2026-11",
+            "params": "124 Md total / 5,5 Md actifs",
+            "license": "Non précisée",
+            "access": "open",
+            "note": "Open-source ; contexte 1 M ; multimodal natif"
+          }
+        ],
+        "hardware": [],
+        "notes": [
+          "Série Ling open-sourcée par Ant Group depuis 2025 (Ling 1.0 → 3.2) ; licence non précisée sur les dépôts Hugging Face au 2026-12-10."
+        ],
+        "sources": [
+          {
+            "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+            "label": "Hugging Face — inclusionAI/Ling-3.2-flash",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://developer.ant-ling.com/en/docs/models/ling",
+            "label": "Documentation Ling — Ant Group",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.1551,
+          30.2741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Tencent",
+        "city": "Shenzhen",
+        "country": "Chine",
+        "categories": [
+          "LLM",
+          "World model"
+        ],
+        "primary_category": "LLM",
+        "licenses": [
+          "Autre (licence Tencent Hunyuan)",
+          "Autre (licence Tencent)"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Hy4",
+            "category": "LLM",
+            "name": "Hy4 (Hunyuan 4)",
+            "date": "2026-11-04",
+            "params": "Non communiqué (MoE)",
+            "license": "Autre (licence Tencent Hunyuan)",
+            "access": "open",
+            "note": "Flagship MoE de Tencent pour raisonnement, code et tâches agentiques ; poids publiés dans l'écosystème Hunyuan (correction Seba 2026-12-10 : pas close source) ; référencé par le leaderboard fournisseurs d'Artificial Analysis"
+          },
+          {
+            "family": "HY-World",
+            "category": "World model",
+            "name": "HY-World 2.x (2.0 → 2.1)",
+            "date": "2026-04",
+            "params": "Composants 1,2 Md – 80 Md",
+            "license": "Autre (licence Tencent)",
+            "access": "open",
+            "note": "World model multi-modal : texte/image/vidéo → mondes 3D navigables (3DGS, meshes) ; poids, code et détails techniques ouverts ; comparable à Marble (fermé) selon les auteurs ; mise à jour 2.1 en juillet 2026"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://artificialanalysis.ai/leaderboards/providers",
+            "label": "Artificial Analysis — LLM API Providers Leaderboard (2026-12-10)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://hy4ai.com/",
+            "label": "hy4ai.com — fiche Hy4 (Tencent Hunyuan 4)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://github.com/Tencent-Hunyuan/HY-World-2.0",
+            "label": "GitHub — Tencent-Hunyuan/HY-World-2.0 (poids ouverts mai 2026)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://arxiv.org/abs/2604.14268",
+            "label": "arXiv — HY-World 2.0 (rapport technique)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0579,
+          22.5431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Baidu",
+        "city": "Pékin",
+        "country": "Chine",
+        "categories": [
+          "Image/Vidéo"
+        ],
+        "primary_category": "Image/Vidéo",
+        "licenses": [
+          "Apache 2.0"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "ERNIE",
+            "category": "Image/Vidéo",
+            "name": "ERNIE-Image",
+            "date": "2026-04-07",
+            "params": "8 Md (DiT single-stream)",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Rendu texte dense ; variante Turbo du 2026-04-02 (~50 pas, DMD+RL)"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://huggingface.co/baidu/ERNIE-Image",
+            "label": "Hugging Face — baidu/ERNIE-Image (Apache 2.0)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Lightricks",
+        "city": "Jérusalem",
+        "country": "Israël",
+        "categories": [
+          "Image/Vidéo"
+        ],
+        "primary_category": "Image/Vidéo",
+        "licenses": [
+          "Licence communautaire"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "LTX",
+            "category": "Image/Vidéo",
+            "name": "LTX-2",
+            "date": "2026-01-05",
+            "params": "~18,9 Md",
+            "license": "LTX-2 Community License",
+            "access": "open",
+            "note": "Vidéo + audio 4K natif ; gratuit si CA < 10 M$, licence commerciale payante au-dessus"
+          },
+          {
+            "family": "LTX",
+            "category": "Image/Vidéo",
+            "name": "LTX-2.3",
+            "date": "2026-03",
+            "params": "Non communiqué",
+            "license": "LTX-2.x Community License",
+            "access": "open"
+          },
+          {
+            "family": "LTX",
+            "category": "Image/Vidéo",
+            "name": "LTX-2.5",
+            "date": "2026-07-23",
+            "params": "~22 Md (transformeur)",
+            "license": "LTX-2.x Community License",
+            "access": "open",
+            "note": "Accès gated (accord à cliquer sur Hugging Face)"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://huggingface.co/Lightricks/LTX-2",
+            "label": "Hugging Face — Lightricks/LTX-2",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2",
+            "label": "Licence LTX-2 Community License Agreement (2026-01-05)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/Lightricks/LTX-2.5",
+            "label": "Hugging Face — Lightricks/LTX-2.5",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2137,
+          31.7683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "OpenMOSS (Fudan / MOSI Intelligence)",
+        "city": "Shanghai",
+        "country": "Chine",
+        "categories": [
+          "Image/Vidéo"
+        ],
+        "primary_category": "Image/Vidéo",
+        "licenses": [
+          "Apache 2.0"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "MOSS",
+            "category": "Image/Vidéo",
+            "name": "MOSS-Image-Base",
+            "date": "2026-10-11",
+            "params": "≈5 Md (DiT)",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Génération d'images avec rendu de texte dense et contrôle de mise en page ; invites jusqu'à 4 000 tokens ; bilingue EN/CN ; support jour-zéro stable-diffusion.cpp le 2026-10-16 ; variante SFT exclue (fine-tune)"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base",
+            "label": "Hugging Face — OpenMOSS-Team/MOSS-Image-Base (2026-10-11, Apache 2.0)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://github.com/OpenMOSS/MOSS-Image",
+            "label": "GitHub — OpenMOSS/MOSS-Image",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4737,
+          31.2304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Ideogram",
+        "city": "Toronto",
+        "country": "Canada",
+        "categories": [
+          "Image/Vidéo"
+        ],
+        "primary_category": "Image/Vidéo",
+        "licenses": [
+          "Autre (licence Ideogram)"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Ideogram",
+            "category": "Image/Vidéo",
+            "name": "Ideogram 4",
+            "date": "2026-05-30",
+            "params": "Non communiqué",
+            "license": "Autre (licence Ideogram)",
+            "access": "open",
+            "note": "Rendu de texte dense dans les images ; poids fp8/nf4 sur Hugging Face"
+          },
+          {
+            "family": "Ideogram",
+            "category": "Image/Vidéo",
+            "name": "Ideogram 4.6 dev",
+            "date": "2026-12-01",
+            "params": "Non communiqué",
+            "license": "Autre (licence Ideogram)",
+            "access": "open",
+            "note": "Support jour-zéro dans stable-diffusion.cpp le 2026-12-10"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://huggingface.co/ideogram-ai/ideogram-4-fp8",
+            "label": "Hugging Face — ideogram-ai/ideogram-4-fp8 (2026-05-30)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+            "label": "Hugging Face — ideogram-ai/Ideogram-4.6-dev (2026-12-01)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3832,
+          43.6532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "NVIDIA",
+        "city": "Santa Clara",
+        "country": "États-Unis",
+        "categories": [
+          "ASR",
+          "World model"
+        ],
+        "primary_category": "ASR",
+        "licenses": [
+          "OpenMDW-1.1"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Nemotron",
+            "category": "ASR",
+            "name": "Nemotron 3.5 Transcribe",
+            "date": "2026-10-28",
+            "params": "~34 Md (backbone 30B-A3B + 600 M ASR + ~99 M diarisation)",
+            "license": "OpenMDW-1.1",
+            "access": "open",
+            "note": "40 langues ; attribution des locuteurs ; horodatages mots par mots ; instructions en langage naturel"
+          },
+          {
+            "family": "Cosmos",
+            "category": "World model",
+            "name": "Cosmos (plateforme)",
+            "date": "2025-01",
+            "params": "Non communiqué",
+            "license": "OpenMDW-1.1",
+            "access": "open",
+            "note": "Plateforme ouverte de world models pour l'IA physique : robotique, véhicules autonomes, industrie ; modèles, données et frameworks ; mises à jour continues en 2026"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+            "label": "Hugging Face — NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://www.nvidia.com/en-us/ai/cosmos/",
+            "label": "NVIDIA — plateforme Cosmos",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://docs.nvidia.com/cosmos/latest/license.html",
+            "label": "NVIDIA — licence Cosmos OpenMDW-1.1 (page mise à jour 2026-10-30)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.9552,
+          37.3541
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "FireRed Team (Xiaohongshu)",
+        "city": "Shanghai",
+        "country": "Chine",
+        "categories": [
+          "ASR"
+        ],
+        "primary_category": "ASR",
+        "licenses": [
+          "Apache 2.0"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "FireRedASR",
+            "category": "ASR",
+            "name": "FireRedASR2S",
+            "date": "2026-02",
+            "params": "Non communiqué",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Tout-en-un : ASR + VAD + identification de langue + ponctuation ; mandarin (20+ dialectes) + anglais + code-switching ; FireRedASR2-AED/-LLM mis à jour le 2026-03-12"
+          }
+        ],
+        "hardware": [],
+        "notes": [],
+        "sources": [
+          {
+            "url": "https://github.com/FireRedTeam/FireRedASR2S",
+            "label": "GitHub — FireRedTeam/FireRedASR2S",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/FireRedTeam/FireRedASR2-AED",
+            "label": "Hugging Face — FireRedTeam/FireRedASR2-AED",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4737,
+          31.2304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "World Labs",
+        "city": "San Francisco",
+        "country": "États-Unis",
+        "categories": [
+          "World model"
+        ],
+        "primary_category": "World model",
+        "licenses": [
+          "Fermé (produit)"
+        ],
+        "accesses": [
+          "closed"
+        ],
+        "models": [
+          {
+            "family": "Marble",
+            "category": "World model",
+            "name": "Marble",
+            "date": "2025-11-12",
+            "params": "Non communiqué",
+            "license": "Fermé (produit)",
+            "access": "closed",
+            "note": "Premier produit commercial de world model : environnements 3D persistants et navigables depuis texte, image ou croquis ; freemium + offres payantes"
+          }
+        ],
+        "hardware": [],
+        "notes": [
+          "Fondé en 2024 par Fei-Fei Li (spatial intelligence) avec Justin Johnson, Christoph Lassner et Ben Mildenhall."
+        ],
+        "sources": [
+          {
+            "url": "https://worldlabs.ai/blog/marble-world-model",
+            "label": "World Labs — Marble (2025-11-12)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://techcrunch.com/2025/11/12/fei-fei-lis-world-labs-speeds-up-the-world-model-race-with-marble-its-first-commercial-product/",
+            "label": "TechCrunch — Marble (2025-11-12)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4194,
+          37.7749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "AMI Labs",
+        "city": "Paris",
+        "country": "France",
+        "categories": [
+          "World model"
+        ],
+        "primary_category": "World model",
+        "licenses": [],
+        "accesses": [],
+        "models": [],
+        "hardware": [],
+        "notes": [
+          "Levée de 1,03 Md$ en mars 2026 (valorisation pre-money 3,5 Md$) ; cofondateurs Yann LeCun (prix Turing), Alexandre LeBrun (CEO), Laurent Solly, Pascale Fung, Saining Xie, Michael Rabbat ; world models « JEPA » pour comprendre, prédire, planifier et agir dans le monde physique (santé — premier partenaire Nabla, robotique, industrie) ; sièges Paris, New York, Montréal, Singapour ; aucun modèle publié au 2026-12-10."
+        ],
+        "sources": [
+          {
+            "url": "https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/",
+            "label": "TechCrunch — AMI Labs lève 1,03 Md$ (2026-03-09)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3422,
+          48.8606
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Fireworks AI",
+        "city": "San Mateo",
+        "country": "États-Unis",
+        "categories": [
+          "Inférence API"
+        ],
+        "primary_category": "Inférence API",
+        "licenses": [],
+        "accesses": [],
+        "models": [],
+        "hardware": [],
+        "notes": [
+          "Plateforme d'inférence rapide pour modèles ouverts et propriétaires ; fine-tuning et agents ; référencée par le leaderboard fournisseurs d'Artificial Analysis."
+        ],
+        "sources": [
+          {
+            "url": "https://artificialanalysis.ai/leaderboards/providers",
+            "label": "Artificial Analysis — LLM API Providers Leaderboard (2026-12-10)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://www.fireworks.ai/",
+            "label": "Fireworks AI — site officiel",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3255,
+          37.563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Together AI",
+        "city": "San Francisco",
+        "country": "États-Unis",
+        "categories": [
+          "Inférence API"
+        ],
+        "primary_category": "Inférence API",
+        "licenses": [],
+        "accesses": [],
+        "models": [],
+        "hardware": [],
+        "notes": [
+          "Plateforme full-stack IA : inférence serverless de modèles ouverts, fine-tuning, clusters GPU à la demande ; fondée en 2022."
+        ],
+        "sources": [
+          {
+            "url": "https://artificialanalysis.ai/leaderboards/providers",
+            "label": "Artificial Analysis — LLM API Providers Leaderboard (2026-12-10)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://www.together.ai/",
+            "label": "Together AI — site officiel",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4194,
+          37.7749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Groq",
+        "city": "Mountain View",
+        "country": "États-Unis",
+        "categories": [
+          "Inférence API"
+        ],
+        "primary_category": "Inférence API",
+        "licenses": [],
+        "accesses": [],
+        "models": [],
+        "hardware": [],
+        "notes": [
+          "Inférence ultra-rapide sur puces propres LPU (Language Processing Unit) ; accord de licence ~20 Md$ avec Nvidia annoncé en décembre 2025, la société reste indépendante."
+        ],
+        "sources": [
+          {
+            "url": "https://artificialanalysis.ai/leaderboards/providers",
+            "label": "Artificial Analysis — LLM API Providers Leaderboard (2026-12-10)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Groq",
+            "label": "Wikipedia — Groq",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.0838,
+          37.3861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Cerebras",
+        "city": "Sunnyvale",
+        "country": "États-Unis",
+        "categories": [
+          "Inférence API"
+        ],
+        "primary_category": "Inférence API",
+        "licenses": [],
+        "accesses": [],
+        "models": [],
+        "hardware": [],
+        "notes": [
+          "Inférence sur processeurs wafer-scale (wafer-scale engine) ; sert rapidement des modèles ouverts."
+        ],
+        "sources": [
+          {
+            "url": "https://artificialanalysis.ai/leaderboards/providers",
+            "label": "Artificial Analysis — LLM API Providers Leaderboard (2026-12-10)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://www.cerebras.ai/",
+            "label": "Cerebras — site officiel",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.0363,
+          37.3688
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Baseten",
+        "city": "San Francisco",
+        "country": "États-Unis",
+        "categories": [
+          "Décision",
+          "Inférence API"
+        ],
+        "primary_category": "Décision",
+        "licenses": [
+          "Apache 2.0 + MIT"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Mammoth & Elephant",
+            "category": "Décision",
+            "name": "Mammoth-1 (27B)",
+            "date": "2026-10-21",
+            "params": "27 Md (post-entraînement de Qwen3.5-27B)",
+            "license": "Apache 2.0 + MIT",
+            "access": "open",
+            "note": "N° 1 du Jev Decision Index 0.4 (71,24 sur 208 modèles) ; entrées texte + images ; contexte 16 384 jetons ; poids sur Hugging Face (baselabs/mammoth-1)."
+          },
+          {
+            "family": "Mammoth & Elephant",
+            "category": "Décision",
+            "name": "Elephant-1 (9B)",
+            "date": "2026-10-21",
+            "params": "9 Md (post-entraînement de Qwen3.5-9B)",
+            "license": "Apache 2.0 + MIT",
+            "access": "open",
+            "note": "Meilleur modèle de moins de 15 Md au Jev Decision Index (62,65) ; à égalité avec d1-ultra sur l'Artificial Analysis Decision Index (65)."
+          }
+        ],
+        "hardware": [],
+        "notes": [
+          "Plateforme d'inférence production pour modèles ouverts et propriétaires.",
+          "Base Labs = laboratoire de recherche interne de Baseten ; licence : modifications Baseten sous MIT, base Qwen3.5 sous Apache 2.0."
+        ],
+        "sources": [
+          {
+            "url": "https://artificialanalysis.ai/leaderboards/providers",
+            "label": "Artificial Analysis — LLM API Providers Leaderboard (2026-12-10)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://www.baseten.co/",
+            "label": "Baseten — site officiel",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://labs.baseten.co/articles/mammoth-1-and-elephant-1-frontier-decision-models",
+            "label": "Base Labs — rapport Mammoth-1 & Elephant-1 (oct. 2026)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/baselabs/mammoth-1",
+            "label": "Hugging Face — baselabs/mammoth-1 (licence)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://artificialanalysis.ai/articles/decision-index-v2",
+            "label": "Artificial Analysis — Decision Index v2 (2026-11-08)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4194,
+          37.7749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Nebius",
+        "city": "Amsterdam",
+        "country": "Pays-Bas",
+        "categories": [
+          "Inférence API"
+        ],
+        "primary_category": "Inférence API",
+        "licenses": [],
+        "accesses": [],
+        "models": [],
+        "hardware": [],
+        "notes": [
+          "Cloud IA full-stack ; siège Amsterdam, cotée au Nasdaq (NBIS) ; datacenters en Europe, aux États-Unis et en Israël."
+        ],
+        "sources": [
+          {
+            "url": "https://artificialanalysis.ai/leaderboards/providers",
+            "label": "Artificial Analysis — LLM API Providers Leaderboard (2026-12-10)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://nebius.com/about",
+            "label": "Nebius — à propos (siège Amsterdam)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8952,
+          52.3702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Scaleway",
+        "city": "Paris",
+        "country": "France",
+        "categories": [
+          "Inférence API"
+        ],
+        "primary_category": "Inférence API",
+        "licenses": [],
+        "accesses": [],
+        "models": [],
+        "hardware": [],
+        "notes": [
+          "Cloud français (groupe Iliad) : serveurs, GPU et inférence managée ; héberge des modèles ouverts."
+        ],
+        "sources": [
+          {
+            "url": "https://artificialanalysis.ai/leaderboards/providers",
+            "label": "Artificial Analysis — LLM API Providers Leaderboard (2026-12-10)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://www.scaleway.com/",
+            "label": "Scaleway — site officiel",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3422,
+          48.8606
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "DigitalOcean",
+        "city": "New York",
+        "country": "États-Unis",
+        "categories": [
+          "Inférence API"
+        ],
+        "primary_category": "Inférence API",
+        "licenses": [],
+        "accesses": [],
+        "models": [],
+        "hardware": [],
+        "notes": [
+          "Cloud public US : GPU Droplets et inférence managée pour modèles ouverts."
+        ],
+        "sources": [
+          {
+            "url": "https://artificialanalysis.ai/leaderboards/providers",
+            "label": "Artificial Analysis — LLM API Providers Leaderboard (2026-12-10)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://www.digitalocean.com/",
+            "label": "DigitalOcean — site officiel",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.006,
+          40.7128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Databricks",
+        "city": "San Francisco",
+        "country": "États-Unis",
+        "categories": [
+          "Inférence API"
+        ],
+        "primary_category": "Inférence API",
+        "licenses": [],
+        "accesses": [],
+        "models": [],
+        "hardware": [],
+        "notes": [
+          "Plateforme data+AI ; inférence de modèles ouverts et propriétaires ; créateur du modèle ouvert DBRX (2024)."
+        ],
+        "sources": [
+          {
+            "url": "https://artificialanalysis.ai/leaderboards/providers",
+            "label": "Artificial Analysis — LLM API Providers Leaderboard (2026-12-10)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://www.databricks.com/",
+            "label": "Databricks — site officiel",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4194,
+          37.7749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "CoreWeave",
+        "city": "Livingston (New Jersey)",
+        "country": "États-Unis",
+        "categories": [
+          "Inférence API"
+        ],
+        "primary_category": "Inférence API",
+        "licenses": [],
+        "accesses": [],
+        "models": [],
+        "hardware": [],
+        "notes": [
+          "Cloud GPU spécialisé ; datacenters au New Jersey et expansion internationale ; inférence et entraînement de modèles."
+        ],
+        "sources": [
+          {
+            "url": "https://artificialanalysis.ai/leaderboards/providers",
+            "label": "Artificial Analysis — LLM API Providers Leaderboard (2026-12-10)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/CoreWeave",
+            "label": "Wikipedia — CoreWeave",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.3133,
+          40.7947
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "TypeSafe AI",
+        "city": "San Francisco",
+        "country": "États-Unis",
+        "categories": [
+          "Décision"
+        ],
+        "primary_category": "Décision",
+        "licenses": [
+          "Fermé (API)"
+        ],
+        "accesses": [
+          "closed"
+        ],
+        "models": [
+          {
+            "family": "Jev",
+            "category": "Décision",
+            "name": "Jev 1.13 / 1.14",
+            "date": "2026-09-15",
+            "params": "Non publiée (« neither small nor an LLM »)",
+            "license": "Fermé (API)",
+            "access": "closed",
+            "note": "Premier modèle de décision (« System One ») : état + questions typées (choice / score / noul) en entrée, probabilités calibrées en sortie — aucun texte généré. Jev 1.13 (stable) et 1.14 (2026-10-14, alias jev-preview). API à 0,042 $/M jetons en entrée, sortie gratuite ; texte seul, 64 000 jetons par requête."
+          }
+        ],
+        "hardware": [],
+        "notes": [
+          "Société fondée en 2024 ; seed de 40 M$ menée par DCVC (annoncé le 2026-09-15). Poids non publiés — accès API uniquement. SDK Python/JavaScript sous MIT."
+        ],
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Jev_(AI_model)",
+            "label": "Wikipedia — Jev (AI model)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://arxiv.org/abs/2609.37647",
+            "label": "arXiv — Evaluating and Benchmarking the System One Model Jev (2026-09-29)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://quelleia.com/modeles-de-decision/",
+            "label": "QUELLE IA — dossier Modèles de décision (relevés du 2026-12-07)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4194,
+          37.7749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Cloudflare",
+        "city": "San Francisco",
+        "country": "États-Unis",
+        "categories": [
+          "Décision"
+        ],
+        "primary_category": "Décision",
+        "licenses": [
+          "Apache 2.0"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Clef",
+            "category": "Décision",
+            "name": "Clef (27B)",
+            "date": "2026-10-01",
+            "params": "27 Md (base Qwen3.8-27B gelée + tête de routage)",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Décision multimodale (texte, JSON, images, vidéo), contexte 64 000 jetons ; compatible API Jev ; hébergé Workers AI."
+          },
+          {
+            "family": "Clef",
+            "category": "Décision",
+            "name": "Clef-flash (9B)",
+            "date": "2026-10-01",
+            "params": "9 Md (base Qwen3.5-9B gelée + tête de routage)",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "Variante rapide (médiane 38,8 ms) pour les décisions en chaud ; même API que Clef."
+          }
+        ],
+        "hardware": [],
+        "notes": [
+          "Premiers modèles de décision entraînés par Cloudflare, ouverts (poids Apache 2.0 sur Hugging Face). Clef-omni (30B MoE, 3 Md actifs, entrée audio) documenté dans la doc Workers AI. Entraînement : post-entraînement LoRA + RLCD (Reinforcement Learning for Calibrated Decisions)."
+        ],
+        "sources": [
+          {
+            "url": "https://blog.cloudflare.com/clef-decision-models/",
+            "label": "Cloudflare — Introducing Clef (2026-10-01)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://developers.cloudflare.com/workers-ai/concepts/decision-models/",
+            "label": "Cloudflare Workers AI — doc Decision models",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4194,
+          37.7749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "org": "Bespoke Labs",
+        "city": "San Francisco",
+        "country": "États-Unis",
+        "categories": [
+          "Décision"
+        ],
+        "primary_category": "Décision",
+        "licenses": [
+          "Apache 2.0",
+          "CC-BY-NC-4.0"
+        ],
+        "accesses": [
+          "open"
+        ],
+        "models": [
+          {
+            "family": "Nimble",
+            "category": "Décision",
+            "name": "Nimble-9B (v1 → v4.1)",
+            "date": "2026-09-18",
+            "params": "9 Md (LoRA sur Qwen3.5-9B) ; v4-max : 27 Md",
+            "license": "Apache 2.0",
+            "access": "open",
+            "note": "« Open Jev » : adaptateur LoRA + données (2 676 exemples d'entraînement) + recette d'entraînement publiés, sans distillation. v4.1-max (27 Md) : poids sur Hugging Face ; variante v3 sous CC BY-NC 4.0. Disponible sur Ollama (ollama pull nimble)."
+          }
+        ],
+        "hardware": [],
+        "notes": [
+          "Bespoke Labs : laboratoire de data curation et d'environnements RL (OpenThoughts, Curator), siège à San Francisco."
+        ],
+        "sources": [
+          {
+            "url": "https://github.com/bespokelabsai/nimble",
+            "label": "GitHub — bespokelabsai/nimble (modèle, données, recette)",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://huggingface.co/bespokelabs/Bespoke-Nimble-9B",
+            "label": "Hugging Face — Bespoke-Nimble-9B",
+            "verifie": "2026-12-10"
+          },
+          {
+            "url": "https://pitchbook.com/profiles/company/651710-80",
+            "label": "PitchBook — Bespoke Labs (siège San Francisco)",
+            "verifie": "2026-12-10"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4194,
+          37.7749
+        ]
+      }
+    }
+  ]
+}
